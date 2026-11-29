@@ -1973,12 +1973,21 @@
       "sha1": "e97091bf86df47034f70cd1e2973c1997b73cfbd"
     },
     {
+      "path": "overrides/mods/ragdoll_emf_compat-1.0.0.jar",
+      "sha1": "a38e3a73731542d851aa0ca4b6a3e419c2f01dc7",
+      "side": "client"
+    },
+    {
       "path": "overrides/mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
       "sha1": "888c6175492105f4df7be86ad5bc0fb65332064e"
     },
     {
       "path": "overrides/options.txt",
       "sha1": "1cb9630076230c9b0a01fe800a38a8d97d83a8ff"
+    },
+    {
+      "path": "overrides/packweaver.jar",
+      "sha1": "1a353c36e230b309dfaa261e8f4f722275ca4892"
     },
     {
       "path": "overrides/resourcepacks/FA+Player-vEA.0.4.1.zip",
