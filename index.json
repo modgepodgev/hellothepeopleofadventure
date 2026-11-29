@@ -213,6 +213,10 @@
       "sha1": "fbcdb2d83f70a5ed9185c77dc787bff7e202978d"
     },
     {
+      "path": "content/mods/emf-x-ragdoll-compat.json",
+      "sha1": "1b82a2a4e6caf2a31459ecb0f323e88c7237ddc1"
+    },
+    {
       "path": "content/mods/emi.json",
       "sha1": "4756d68656791d535d0c148ec5e687dd2505515c"
     },
