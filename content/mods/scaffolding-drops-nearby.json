@@ -1,0 +1,23 @@
+{
+  "name": "Scaffolding Drops Nearby",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "uO522mgw",
+      "slug": "scaffolding-drops-nearby",
+      "versionId": "MoI1myQu",
+      "versionNumber": "1.21.1-3.6-fabric+forge+neo",
+      "filename": "scaffoldingdropsnearby-1.21.1-3.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/uO522mgw/versions/MoI1myQu/scaffoldingdropsnearby-1.21.1-3.6.jar",
+      "sha1": "b35d5eb9fde10c51327c3c0605ede58c77ecdb38",
+      "sha512": "f7829a9b5d0f38c14d89f937d9a84c4bd42aad3f8b7713469e64e03b7067b540a6bf804ebb95896ac006a4cea4a57bfa6c96494167584c75f873cb109cc9a872",
+      "fileSize": 33181
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

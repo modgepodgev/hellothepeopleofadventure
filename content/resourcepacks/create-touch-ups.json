@@ -1,0 +1,23 @@
+{
+  "name": "Create Touch-Ups",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "BmapKTHd",
+      "slug": "create-touch-ups",
+      "versionId": "aoJf3Iu6",
+      "versionNumber": "1.0",
+      "filename": "Create Touch-Ups v1.0.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/BmapKTHd/versions/aoJf3Iu6/Create%20Touch-Ups%20v1.0.zip",
+      "sha1": "8d6e637d9f9dcad4a693c9c3c460b8aef8ed5de0",
+      "sha512": "64f44f78f580428454f071f3af4662fd54ba8dcce5ad1d4c57b6408807214cc7c5aeb98d519a3f91f02df39b92c2f14badda4e994a5b0caacda1f67c7d40516a",
+      "fileSize": 150044
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

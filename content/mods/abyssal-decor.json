@@ -1,0 +1,23 @@
+{
+  "name": "Abyssal Decor",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "dzmhUvoY",
+      "slug": "abyssal-decor",
+      "versionId": "oPxSZMWy",
+      "versionNumber": "0.11.0",
+      "filename": "abyssal_decor_1.21.1_0.11.0_Neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/dzmhUvoY/versions/oPxSZMWy/abyssal_decor_1.21.1_0.11.0_Neoforge.jar",
+      "sha1": "8033176da762df7e9455f6c8584b20b7461c707f",
+      "sha512": "58c1f233fb56f3360c772ee77525f23da3877738fe20ebff81f8841de47dd81dda420495e2b03407b5ae9078a2457d4d51b654fe65ccfe61cd97993f6f1e562c",
+      "fileSize": 10533318
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "CC: Tweaked",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "gu7yAYhd",
+      "slug": "cc-tweaked",
+      "versionId": "2jhB1Ii4",
+      "versionNumber": "1.122.0",
+      "filename": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/gu7yAYhd/versions/2jhB1Ii4/cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "sha1": "19fcf36b45d5927c8e5785bbf08c8a58fac4ee6a",
+      "sha512": "a111e0afd652843051017149517e8d3b24c17264a8484b50958a9ce108a83991c281e5080c7ae4ad56451b87eb16df52874bfef784ec8b4270d2c57e2d0b84e1",
+      "fileSize": 3220921
+    }
+  },
+  "dependents": [
+    "OPNBxiZD",
+    "mh9nQqo4"
+  ],
+  "optionalDependents": [
+    "zuARv1N7"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

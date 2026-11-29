@@ -1,0 +1,23 @@
+{
+  "name": "Amber",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "vjGZJDu5",
+      "slug": "amber",
+      "versionId": "kaD3D1LR",
+      "versionNumber": "11.7.1+1.21.1",
+      "filename": "amber-neoforge-11.7.1+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vjGZJDu5/versions/kaD3D1LR/amber-neoforge-11.7.1%2B1.21.1.jar",
+      "sha1": "ea1ecf5d4396a2191eb671676397b2cfd62d6da9",
+      "sha512": "0077a98669c6680d78305abaefdee33e2b55ce5b10a9df1e55e2bde43e414eaa4a6af6ff0d2e620e4bcc9d6dcca5241c56422210050a5872aca5ee7f3e263985",
+      "fileSize": 412485
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

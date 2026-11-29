@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Remover",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pLxsKvNt",
+      "slug": "reliable-remover",
+      "versionId": "s6VYI2JD",
+      "versionNumber": "3.9.4+1.21.1-neoforge",
+      "filename": "reliable_remover-3.9.4+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pLxsKvNt/versions/s6VYI2JD/reliable_remover-3.9.4%2B1.21.1-neoforge.jar",
+      "sha1": "d2e47532666a0fc983e9d527ede9e79d8dd3e40b",
+      "sha512": "bdcd6a794b5fc4a2b8f3230bd9c9ecef75792044a940e410a516968a03b0a0b87000183f0f1aa1973a653fada710253f3f6509fc96844480afef20dac82c3981",
+      "fileSize": 202087
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

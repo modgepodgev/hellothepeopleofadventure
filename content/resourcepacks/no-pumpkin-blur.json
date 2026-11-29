@@ -1,0 +1,23 @@
+{
+  "name": "No Pumpkin Blur",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "iQRsGaVM",
+      "slug": "no-pumpkin-blur",
+      "versionId": "kcDL19Mv",
+      "versionNumber": "1.4",
+      "filename": "No Pumpkin Blur 1.4.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/iQRsGaVM/versions/kcDL19Mv/No%20Pumpkin%20Blur%201.4.zip",
+      "sha1": "079caf05c2fc2f68b9c4597ad907ebbedb11b052",
+      "sha512": "6aff949816698505c761aa79966c05ecf818eeba4a8f8397b73121f1f415c992d263071050bdfccad6ddda64d2ca2b217e2cfd8d3498c2070ccfcb46e0a570be",
+      "fileSize": 768
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

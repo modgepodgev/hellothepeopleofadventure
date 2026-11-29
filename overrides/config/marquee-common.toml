@@ -1,0 +1,4 @@
+[crafting]
+	#Whether the Digital Projector can be crafted in survival. Off = creative-only.
+	#Read when recipes load (world start / /reload).
+	digitalProjectorCraftable = false

@@ -1,0 +1,16 @@
+[performance]
+	#Maximum number of projectors decoding media at once on this client. The closest ones win.
+	# Default: 4
+	# Range: 1 ~ 32
+	maxActiveSessions = 4
+
+[visuals]
+	#Render the light beam between a projector and its picture.
+	renderBeam = true
+	#How strongly ambient light washes out projected pictures. 0 = never, 1 = fully.
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	washoutStrength = 0.85
+	#Project pictures as decals that wrap over blocks with real perspective.
+	#Turn off to fall back to a flat picture on one block face (e.g. if a shaderpack breaks decals).
+	decalProjection = true

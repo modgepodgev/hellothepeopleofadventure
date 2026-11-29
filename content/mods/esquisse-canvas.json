@@ -1,0 +1,23 @@
+{
+  "name": "Esquisse - Canvas",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "AsXvmvsr",
+      "slug": "esquisse-canvas",
+      "versionId": "nOSM7WAd",
+      "versionNumber": "0.3.9",
+      "filename": "esquissecanvas-0.3.9.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/AsXvmvsr/versions/nOSM7WAd/esquissecanvas-0.3.9.jar",
+      "sha1": "4691c7a051f008ac4ebd3b2b1175b6d8a6ffe526",
+      "sha512": "a3aebe3b7f3539cf83438425f98448ab95dff70c79f4bccf85b9159cb9e028c5ee44f77f44b9e2cd42b650fea0bea368e17eaeaffdc82c405beb7df863789e0d",
+      "fileSize": 64394
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

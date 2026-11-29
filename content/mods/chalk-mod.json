@@ -1,0 +1,23 @@
+{
+  "name": "Chalk",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "YWGP4Y1d",
+      "slug": "chalk-mod",
+      "versionId": "KaChwzyu",
+      "versionNumber": "2.0.4",
+      "filename": "chalk-neoforge-1.21.1-2.0.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/YWGP4Y1d/versions/KaChwzyu/chalk-neoforge-1.21.1-2.0.4.jar",
+      "sha1": "4944bcca10de0ff2c75aaed3ab898338f1433ebf",
+      "sha512": "3c0041c53f0031c057474631cb8ee30153d5c800f30fae1843a7ffb7bbcb74b18a805be95281e7096a92f1910cc8f7826a16023baa7afbda87c803ca423b7cf4",
+      "fileSize": 793033
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

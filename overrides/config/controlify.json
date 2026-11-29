@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "hd_haptic": {
+        "enabled": true
+      },
+      "gyro": {
+        "invert_yaw": false,
+        "button_mode": "on",
+        "yaw_mode": "yaw",
+        "flick_stick": false,
+        "look_sensitivity": 0.0,
+        "relative_mode": false,
+        "invert_pitch": false
+      },
+      "bluetooth_device": {
+        "dont_show_warning": false
+      },
+      "generic": {
+        "disable_fly_drifting": false,
+        "guide": {
+          "verbosity": "full",
+          "show_ingame_guide": true,
+          "ingame_guide_bottom": false,
+          "show_screen_guides": true
+        },
+        "keyboard": {
+          "show_on_screen_keyboard": true,
+          "hint_cursor": true,
+          "hint_command_suggester": true,
+          "hint_sign_line": false
+        },
+        "auto_jump": false,
+        "toggle_sprint": false,
+        "toggle_sneak": true
+      },
+      "input": {
+        "radial_menu": {
+          "actions": [
+            "controlify:toggle_hud_visibility",
+            "controlify:toggle_debug_menu",
+            "controlify:drop_stack",
+            "controlify:open_chat",
+            "controlify:swap_hands",
+            "controlify:pick_block",
+            "controlify:take_screenshot",
+            "controlify:show_player_list"
+          ],
+          "button_focus_timeout_ticks": 20
+        },
+        "button_activation_threshold": 0.5,
+        "keep_default_bindings": false,
+        "bindings": {
+          "fabric-key-binding-api-v1:key.spyglass-improvements.use": {
+            "button": "controlify:button/dpad_up"
+          },
+          "controlify:pick_block": {},
+          "controlify:open_chat": {},
+          "clutternomore:change_block_shape": {
+            "button": "controlify:button/dpad_left"
+          }
+        },
+        "sensitivity": {
+          "is_lce": false,
+          "default_deadzone": 0.12,
+          "reduce_aiming": true,
+          "look_curve": "standard",
+          "horizontal": 1.0,
+          "vertical": 0.9,
+          "vertical_invert": false,
+          "virtual_mouse": 1.0
+        }
+      },
+      "rumble": {
+        "enabled": true
+      }
+    }
+  ],
+  "global": {
+    "keyboard_movement": false,
+    "keyboard_movement_whitelist": [],
+    "seen_servers": [
+      "kickingincrediblydopestuff.kinetichosting.gg",
+      "172.240.47.107:25582"
+    ],
+    "show_splitscreen_ad": true,
+    "notify_low_battery": true,
+    "ingame_button_guide_scale": 1.0,
+    "use_enhanced_steam_deck_driver": true,
+    "reach_around": "off",
+    "allow_server_rumble": true,
+    "extra_ui_sounds": true,
+    "virtual_mouse_screens": [
+      "net.avizvul.esquissemod.client.screen.SketchbookScreen",
+      "net.createmod.ponder.foundation.ui.PonderTagIndexScreen",
+      "net.createmod.ponder.foundation.ui.PonderTagScreen",
+      "net.minecraft.client.gui.screens.inventory.AbstractContainerScreen",
+      "net.minecraft.client.gui.screens.TitleScreen"
+    ],
+    "mixed_input": false,
+    "out_of_focus_input": false
+  },
+  "devices": {
+    "36fff830f1e3a9c658ae126aae728d82": {
+      "gyro_calibration": {
+        "offset": {
+          "pitch": 2.3074866E-4,
+          "yaw": 0.004508787,
+          "roll": 7.7633065E-4
+        }
+      }
+    },
+    "c5111303004d5c20a828f0b120c34515": {
+      "gyro_calibration": {
+        "offset": {
+          "pitch": 9.645962E-4,
+          "yaw": 0.0075112926,
+          "roll": 0.0017591879
+        }
+      }
+    }
+  }
+}

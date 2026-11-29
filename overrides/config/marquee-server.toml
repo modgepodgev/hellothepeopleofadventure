@@ -1,0 +1,22 @@
+[projectors]
+	#How many blocks a projector searches ahead for a surface to project onto.
+	# Default: 32
+	# Range: 2 ~ 128
+	maxThrowDistance = 32
+	#Maximum number of entries in a projector's media queue.
+	# Default: 32
+	# Range: 1 ~ 256
+	maxQueueLength = 32
+
+[speakers]
+	#Maximum distance between a speaker and the source it is linked to.
+	# Default: 48
+	# Range: 4 ~ 256
+	linkRange = 48
+
+[permissions]
+	#If true, only operators can change what a projector plays.
+	onlyOpsCanSetMedia = false
+	#Hosts that media links may point to, e.g. ["youtube.com", "cdn.example.org"].
+	#Subdomains are allowed automatically. Empty = any host. water:// links are always allowed.
+	allowedHosts = []

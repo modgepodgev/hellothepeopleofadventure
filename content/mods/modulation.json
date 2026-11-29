@@ -1,0 +1,23 @@
+{
+  "name": "Modulation",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ItRzabx0",
+      "slug": "modulation",
+      "versionId": "RKeFF3tl",
+      "versionNumber": "4.4.0+1.21.1-neoforge",
+      "filename": "modulation-4.4.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ItRzabx0/versions/RKeFF3tl/modulation-4.4.0%2B1.21.1-neoforge.jar",
+      "sha1": "cc4299f387f94b2b653581153381a951b76f933c",
+      "sha512": "6e7085e9841a11b1501c7a402744486b94da369c3774359a19cca8b5764fb27bc9b27cddfca525646961668e21a2b7836eab3ed89f33bb2b32aa8eaa665c1869",
+      "fileSize": 530143
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

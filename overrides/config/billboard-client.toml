@@ -1,0 +1,10 @@
+#Use the rendered player's vertical view angle instead of the viewer's angle to them.
+usePlayerViewPitch = true
+#Number of connected billboard segments when segmented rendering is enabled.
+# Default: 32
+# Range: 8 ~ 32
+segmentCount = 32
+#Scale multiplier for billboard sprites in the inventory paper doll.
+# Default: 1.5
+# Range: 0.5 ~ 3.0
+paperDollScale = 1.5

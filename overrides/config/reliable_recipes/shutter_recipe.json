@@ -1,0 +1,9 @@
+[
+  {
+    "action": "remove_recipe",
+    "id": [
+      "/another_furniture:.*_shutter/",
+      "/everycompat:af/.*_shutter/"
+    ]
+  }
+]

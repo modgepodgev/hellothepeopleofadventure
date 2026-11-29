@@ -1,0 +1,22 @@
+{
+  "totalPatsCounter": {
+    "pats": 92
+  },
+  "entities": {
+    "minecraft:cat": {
+      "pats": 7
+    },
+    "minecraft:trader_llama": {
+      "pats": 14
+    },
+    "minecraft:villager": {
+      "pats": 44
+    },
+    "minecraft:iron_golem": {
+      "pats": 4
+    },
+    "minecraft:player": {
+      "pats": 18
+    }
+  }
+}

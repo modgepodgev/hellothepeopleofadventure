@@ -1,0 +1,23 @@
+{
+  "name": "Grounded",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "65WUS6p6",
+      "slug": "grounded",
+      "versionId": "rMOW6kM5",
+      "versionNumber": "1.21.1-0.2.0",
+      "filename": "grounded-neoforge-1.21.1-0.2.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/65WUS6p6/versions/rMOW6kM5/grounded-neoforge-1.21.1-0.2.0.jar",
+      "sha1": "3a54fd155eac5f62691f573465836c7eff976b52",
+      "sha512": "5f2b4389826ee4d2a3a83478c886338666ca321e18f66a0e7c22a04906714907684ffe5f4f8173217e7fdd33104ddd6e7e4c4d193eec52a0c63da438a4d558fa",
+      "fileSize": 782329
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

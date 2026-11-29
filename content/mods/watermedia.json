@@ -1,0 +1,28 @@
+{
+  "name": "WATERMeDIA: Multimedia API",
+  "side": "client",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "G922NeHS",
+      "slug": "watermedia",
+      "versionId": "qvK4FaDU",
+      "versionNumber": "3.0.3",
+      "filename": "watermedia-3.0.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/G922NeHS/versions/qvK4FaDU/watermedia-3.0.3.jar",
+      "sha1": "42c9c56024d7e30897e20336798a0f6f756df366",
+      "sha512": "f800543401e428adda736e89095aab2748eb806f2b5e40a04a2ab7eeef24fb8a143e1eea827fbd65cbd202d89918583b3ba59797b8ab07073bc560da1472aebf",
+      "fileSize": 3455157
+    }
+  },
+  "dependents": [
+    "4997XcoK"
+  ],
+  "optionalDependents": [
+    "zuARv1N7"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

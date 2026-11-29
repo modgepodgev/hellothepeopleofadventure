@@ -1,0 +1,28 @@
+{
+  "name": "[EMF] Entity Model Features",
+  "side": "client",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "4I1XuqiY",
+      "slug": "entity-model-features",
+      "versionId": "jxHFNlgg",
+      "versionNumber": "3.3.14-neoforge-1.21",
+      "filename": "entity_model_features-3.3.14-1.21-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4I1XuqiY/versions/jxHFNlgg/entity_model_features-3.3.14-1.21-neoforge.jar",
+      "sha1": "7af9fc0c9371a2d563f22f185c08d1bb455e3c36",
+      "sha512": "1228fec675f74b7f71f7aea94cebf32e0edc5ac6282a1ac36d12b0356ee4d9d4040074c533478d73ed5aad0d5d28ebf847c39aa05e31df0c66e8f8bb2348f11b",
+      "fileSize": 667263
+    }
+  },
+  "dependents": [
+    "J9McOdzy",
+    "PIxeWxJ0",
+    "hbGct5uU",
+    "mHqWFw6Z"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

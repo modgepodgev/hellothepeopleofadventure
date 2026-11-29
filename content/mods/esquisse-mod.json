@@ -1,0 +1,23 @@
+{
+  "name": "Esquisse",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "zBH4ocoE",
+      "slug": "esquisse-mod",
+      "versionId": "16ig4jTD",
+      "versionNumber": "0.4.2-1.21.1-21.1.230",
+      "filename": "esquissemod-0.4.2-1.21.1-21.1.230.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/zBH4ocoE/versions/16ig4jTD/esquissemod-0.4.2-1.21.1-21.1.230.jar",
+      "sha1": "37ed6a345a2ece8a55a6890e95be9616b6f67b90",
+      "sha512": "fd345569e338427da9347e19fd7daa41b660e0229e77187fdb4851486077c2f1eccfc5f53b1e2b38de3c6447d40f588841efceeb44c22fc05579849c95dc2ce8",
+      "fileSize": 328943
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
