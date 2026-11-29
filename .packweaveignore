@@ -1,0 +1,40 @@
+# pack documents
+/README.md
+/CHANGELOG.md
+/PACKWEAVE.md
+
+# system files
+._*
+Thumbs.db*
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.apdisk
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+.directory
+$RECYCLE.BIN/
+System Volume Information/
+
+
+# mods files
+.openvr
+.defaultconfigs
+.exposures
+.ffmpeg-8.1.1
+.glaidens_radio_mod
+.map_atlases
+.menuworlds
+.replay_recordings
+.vista_ffmpeg_bin
+overrides/ponders_watched_azimuth.json
+PACKWEAVE.md
+overrides/servers.dat
+overrides/temp_image_dump.png
+

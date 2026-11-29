@@ -202,7 +202,7 @@
     },
     {
       "path": "content/mods/emf-compat-core.json",
-      "sha1": "6901ba10b00430175be91e8d5e48921689e0c04b"
+      "sha1": "cd38592592c653f631a5ee627298f7f63e4445a8"
     },
     {
       "path": "content/mods/emf-compat-exposure.json",
@@ -1573,6 +1573,10 @@
       "sha1": "fda09cd85f8148fd39d1501caac59e849aedb1d7"
     },
     {
+      "path": "overrides/config/ragdoll_emf_compat-client.toml",
+      "sha1": "3400bc4047a38de6153fea5bc8463fdaca19c737"
+    },
+    {
       "path": "overrides/config/ragdoll_reactions-server.toml",
       "sha1": "092a707e18d2cbb1b258d307bdedd91677cc1487"
     },
@@ -1983,10 +1987,6 @@
     {
       "path": "overrides/options.txt",
       "sha1": "8afa5ca41e85e4a03b5c6ca90d8268bed1b436c2"
-    },
-    {
-      "path": "overrides/packweaver.jar",
-      "sha1": "1a353c36e230b309dfaa261e8f4f722275ca4892"
     },
     {
       "path": "overrides/resourcepacks/FA+Player-vEA.0.4.1.zip",
