@@ -401,6 +401,10 @@
       "sha1": "25432aaf7b6b6aa1a4b0ff4356204039a8c2f660"
     },
     {
+      "path": "content/mods/ragdoll_emf_compat-1-0-0.json",
+      "sha1": "b16be327d4cdc203d319438b101557449c7184f2"
+    },
+    {
       "path": "content/mods/reconnectible-chains.json",
       "sha1": "65c908d8a194b4fef8da3d7bd14d84e3a354fcd8"
     },
@@ -1973,17 +1977,12 @@
       "sha1": "e97091bf86df47034f70cd1e2973c1997b73cfbd"
     },
     {
-      "path": "overrides/mods/ragdoll_emf_compat-1.0.0.jar",
-      "sha1": "a38e3a73731542d851aa0ca4b6a3e419c2f01dc7",
-      "side": "client"
-    },
-    {
       "path": "overrides/mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
       "sha1": "888c6175492105f4df7be86ad5bc0fb65332064e"
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "1cb9630076230c9b0a01fe800a38a8d97d83a8ff"
+      "sha1": "8afa5ca41e85e4a03b5c6ca90d8268bed1b436c2"
     },
     {
       "path": "overrides/packweaver.jar",
