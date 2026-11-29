@@ -1,6 +1,6 @@
 # Hello The People Of Adventure
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 142 mods, 8 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 141 mods, 8 resource packs
 
 ## Contents
 
@@ -108,7 +108,6 @@
 - [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.4+1.21.1-neoforge`
 - [Platform](https://modrinth.com/project/platform) `1.4.2`
 - [Portfolio](https://modrinth.com/project/portfolio) `1.6.0-neoforge`
-- [ragdoll_emf_compat-1.0.0](https://cdn.discordapp.com/attachments/814196012776030301/1576675072817500170/ragdoll_emf_compat-1.0.0.jar)
 - [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.6.1+1.21.1-neoforge`
 - [Redelight-map](https://modrinth.com/project/redelight-map) `1.3.0+1.20.5-1.21.1-neoforge`
 - [Redomesticate](https://modrinth.com/project/redomesticate) `2.2.0+1.21.1-neoforge`
