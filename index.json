@@ -22,7 +22,7 @@
     },
     {
       "path": "content/mods/amendments.json",
-      "sha1": "c737b862357426c9e414c255b8bf3079acdfa384"
+      "sha1": "efe3302e6f9d5ced066ee52080df3cf61e3f4cc3"
     },
     {
       "path": "content/mods/another-furniture.json",
@@ -94,7 +94,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "2dc00217454e7dbf27776ebe389d07b700c74f6d"
+      "sha1": "9a1ced5ef3141183bec94bf030aae9a78dfb3821"
     },
     {
       "path": "content/mods/clutternomore.json",
@@ -202,7 +202,7 @@
     },
     {
       "path": "content/mods/emf-compat-core.json",
-      "sha1": "6901ba10b00430175be91e8d5e48921689e0c04b"
+      "sha1": "cd38592592c653f631a5ee627298f7f63e4445a8"
     },
     {
       "path": "content/mods/emf-compat-exposure.json",
@@ -213,12 +213,16 @@
       "sha1": "fbcdb2d83f70a5ed9185c77dc787bff7e202978d"
     },
     {
+      "path": "content/mods/emf-x-ragdoll-compat.json",
+      "sha1": "1b82a2a4e6caf2a31459ecb0f323e88c7237ddc1"
+    },
+    {
       "path": "content/mods/emi.json",
       "sha1": "4756d68656791d535d0c148ec5e687dd2505515c"
     },
     {
       "path": "content/mods/entity-model-features.json",
-      "sha1": "e4cec31bd1709e0d72228080575f1a9e20200e5b"
+      "sha1": "3cf2a7342df7429ff5ffee509d2797a75ba00ea7"
     },
     {
       "path": "content/mods/entityculling.json",
@@ -358,11 +362,11 @@
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "74c00fc91b55f9ce53ebaa9d8ed73f557163a61e"
+      "sha1": "ef5354d01133fdb7e2c8560747fdf9e2fb2d81ca"
     },
     {
       "path": "content/mods/mru.json",
-      "sha1": "7d85687b65fc691f828fe5b335cc1c4de1a4ad4a"
+      "sha1": "5d16a0b46e9580a85be32b1276d6608e35b022a5"
     },
     {
       "path": "content/mods/nirvana-mod.json",

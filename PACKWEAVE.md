@@ -1,10 +1,10 @@
 # Hello The People Of Adventure
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 141 mods, 8 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 142 mods, 8 resource packs
 
 ## Contents
 
-- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.14-neoforge-1.21`
+- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.15-neoforge-1.21`
 - [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.8-neoforge-1.21`
 - [Abundant Atmosphere](https://modrinth.com/project/abundant-atmosphere) `1.21.1-2.0.0-beta2.1`
 - [Abyssal Decor](https://modrinth.com/project/abyssal-decor) `0.11.0`
@@ -12,7 +12,7 @@
 - [Allurement](https://modrinth.com/project/allurement) `5.0.2`
 - [Alternative Rain Sounds](https://modrinth.com/project/alternative-rain-sounds) `1.21.9-1.21.11`
 - [Amber](https://modrinth.com/project/amber) `11.7.1+1.21.1`
-- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.1`
+- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.2`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
 - [Architectury API](https://modrinth.com/project/architectury-api) `13.0.12+neoforge`
 - [Azimuth API](https://modrinth.com/project/azimuth-api) `1.4.10`
@@ -63,6 +63,7 @@
 - [EMF Compat: Create](https://modrinth.com/project/create-emf-compat-skyhook) `2.1.1`
 - [EMF Compat: Exposure](https://modrinth.com/project/emf-compat-exposure) `1.0.1`
 - [EMF Compat: WATUT](https://modrinth.com/project/emf-compat-watut) `1.1.0`
+- [EMF x Ragdoll Compat](https://www.curseforge.com/projects/1840622) `ragdoll_emf_compat-1.0.0.jar`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
 - [Envelope](https://modrinth.com/project/envelope) `0.8.2`
@@ -97,8 +98,8 @@
 - [Modded Gallery Compat](https://modrinth.com/project/gallery-portfolio-compat) `1.6`
 - [ModernFix](https://modrinth.com/project/modernfix) `5.28.0+mc1.21.1`
 - [Modulation](https://modrinth.com/project/modulation) `4.4.0+1.21.1-neoforge`
-- [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.8.5`
-- [MRU](https://modrinth.com/project/mru) `1.0.19+LTS+1.21.1-neoforge`
+- [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.9.0`
+- [MRU](https://modrinth.com/project/mru) `1.0.41+1.21.1-neoforge`
 - [Nirvana](https://modrinth.com/project/nirvana-mod) `2.0.11`
 - [No Man's Land](https://modrinth.com/project/no-mans-land) `1.6.3`
 - [No Pumpkin Blur](https://modrinth.com/project/no-pumpkin-blur) `1.4`
