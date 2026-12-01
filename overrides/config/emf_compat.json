@@ -1,5 +1,7 @@
 {
   "configVersion": 1,
-  "booleans": {},
+  "booleans": {
+   "wallhand.enabled": false
+  },
   "numbers": {}
 }

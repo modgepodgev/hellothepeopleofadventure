@@ -606,7 +606,7 @@
     },
     {
       "path": "overrides/config/DistantHorizons.toml",
-      "sha1": "664dfcb8f4544099d19ddc6b605363c8016b00ca"
+      "sha1": "e884a2134f74960ce505175b1daab6a0e785879b"
     },
     {
       "path": "overrides/config/Weather2/Debug.toml",
@@ -1038,7 +1038,7 @@
     },
     {
       "path": "overrides/config/emf_compat.json",
-      "sha1": "06517b225bd3c1c5177ff2f2232ee573fefe9793"
+      "sha1": "1d8a19aefaf2ec1633878cc00604d7d4d55e64b7"
     },
     {
       "path": "overrides/config/emi.css",
