@@ -1,6 +1,6 @@
 # Hello The People Of Adventure
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 141 mods, 8 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 142 mods, 8 resource packs
 
 ## Contents
 
@@ -63,6 +63,7 @@
 - [EMF Compat: Create](https://modrinth.com/project/create-emf-compat-skyhook) `2.1.1`
 - [EMF Compat: Exposure](https://modrinth.com/project/emf-compat-exposure) `1.0.1`
 - [EMF Compat: WATUT](https://modrinth.com/project/emf-compat-watut) `1.1.0`
+- [EMF x Ragdoll Compat](https://www.curseforge.com/projects/1840622) `ragdoll_emf_compat-1.0.0.jar`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
 - [Envelope](https://modrinth.com/project/envelope) `0.8.2`

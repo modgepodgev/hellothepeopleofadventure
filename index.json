@@ -202,7 +202,7 @@
     },
     {
       "path": "content/mods/emf-compat-core.json",
-      "sha1": "6901ba10b00430175be91e8d5e48921689e0c04b"
+      "sha1": "cd38592592c653f631a5ee627298f7f63e4445a8"
     },
     {
       "path": "content/mods/emf-compat-exposure.json",
@@ -211,6 +211,10 @@
     {
       "path": "content/mods/emf-compat-watut.json",
       "sha1": "fbcdb2d83f70a5ed9185c77dc787bff7e202978d"
+    },
+    {
+      "path": "content/mods/emf-x-ragdoll-compat.json",
+      "sha1": "1b82a2a4e6caf2a31459ecb0f323e88c7237ddc1"
     },
     {
       "path": "content/mods/emi.json",
