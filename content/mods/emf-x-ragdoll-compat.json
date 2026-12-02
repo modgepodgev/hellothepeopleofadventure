@@ -1,6 +1,6 @@
 {
   "name": "EMF x Ragdoll Compat",
-  "side": "auto",
+  "side": "client",
   "explicit": true,
   "disabled": false,
   "preferred": "curseforge",
