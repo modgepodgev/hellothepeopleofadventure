@@ -26,11 +26,15 @@
     },
     {
       "path": "content/mods/another-furniture.json",
-      "sha1": "a9018780dd2cb24749b795eadb11bd53eadbf972"
+      "sha1": "43876a62e6252c55359e4461f88a044553ae5b7d"
     },
     {
       "path": "content/mods/architectury-api.json",
       "sha1": "e1f6030412f5c29abe3471e6fcbe6729b2315c7c"
+    },
+    {
+      "path": "content/mods/asyncparticles.json",
+      "sha1": "23c1d4efa82db3f29721eb8a35c24958ab5732e1"
     },
     {
       "path": "content/mods/azimuth-api.json",
@@ -78,11 +82,11 @@
     },
     {
       "path": "content/mods/chalk-mod.json",
-      "sha1": "4bd2ec918080bba8a03648cb4923f3f0719d9a0b"
+      "sha1": "a9b7e333f3143ef974e27e40b048e50d6fe45968"
     },
     {
       "path": "content/mods/clayworks.json",
-      "sha1": "a4a4046cd027f7b30af27d3b5320ce7807a94355"
+      "sha1": "c5dc412179e752be35c63946d2bb1389665f7440"
     },
     {
       "path": "content/mods/clickthrough-plus.json",
@@ -94,7 +98,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "9a1ced5ef3141183bec94bf030aae9a78dfb3821"
+      "sha1": "61a9381214131e9c7b453290f83bc72ddb15f975"
     },
     {
       "path": "content/mods/clutternomore.json",
@@ -138,11 +142,11 @@
     },
     {
       "path": "content/mods/create-aeronautics.json",
-      "sha1": "9eb576e192d55134d370a7d943f1f10cda7a4968"
+      "sha1": "6a55dacd2232f3b302dfcae42c793eae5d233ef1"
     },
     {
       "path": "content/mods/create-bits-n-bobs.json",
-      "sha1": "657709b10275fa332c45cefcbb2605bea2244de7"
+      "sha1": "6c2aadcd6f7d6a00aecc0c3963aa224d6bc91651"
     },
     {
       "path": "content/mods/create-coasters-simulated.json",
@@ -150,7 +154,7 @@
     },
     {
       "path": "content/mods/create-deco.json",
-      "sha1": "4a67fcb34d95337dc9bf7634e5c92de94c5dc269"
+      "sha1": "ff2d183161bbb56e1a41ae374b5774d5db2d71d7"
     },
     {
       "path": "content/mods/create-design-n-decor.json",
@@ -186,7 +190,7 @@
     },
     {
       "path": "content/mods/create.json",
-      "sha1": "7c3024c0fa96ad58892ea23020711c7779341d03"
+      "sha1": "0ed08163a5db3096dc8bdf4214e5c2c988a0abb3"
     },
     {
       "path": "content/mods/custom-player-models.json",
@@ -199,6 +203,14 @@
     {
       "path": "content/mods/distanthorizons.json",
       "sha1": "33be7776a5e4d732e90c973ae7c0b52a28e20686"
+    },
+    {
+      "path": "content/mods/dye-depot.json",
+      "sha1": "0f2fe79f138dd7b9805d5aa7701e89902ffb7634"
+    },
+    {
+      "path": "content/mods/dye-the-world.json",
+      "sha1": "b12cdce25ddae2f0d24544d0dab8683f9d553843"
     },
     {
       "path": "content/mods/emf-compat-core.json",
@@ -266,7 +278,7 @@
     },
     {
       "path": "content/mods/farmers-delight.json",
-      "sha1": "6e3745c9855eec8e4c048a07968699b00c1b8a66"
+      "sha1": "5aea8c9a7beacda1744ed17214f444e7ce5e6366"
     },
     {
       "path": "content/mods/farmers-respite-unofficial-port.json",
@@ -283,6 +295,10 @@
     {
       "path": "content/mods/fireflight.json",
       "sha1": "f591f44f7791b822e56954be2c879b39763257eb"
+    },
+    {
+      "path": "content/mods/flerovium.json",
+      "sha1": "9f0996c4c4ad4080a2f83bcf0d3285a89aae60d0"
     },
     {
       "path": "content/mods/gallery.json",
@@ -317,8 +333,12 @@
       "sha1": "d9e8b0add1394d7b42f33a18a0fb7d03fcd04e6e"
     },
     {
+      "path": "content/mods/kotlin-for-forge.json",
+      "sha1": "b665d74c2441648d62ef296d41028ff3c8aa0461"
+    },
+    {
       "path": "content/mods/labels.json",
-      "sha1": "1d6d49218c79dcc9e0b1b6057220c90a3eb105a1"
+      "sha1": "0f190f16131e64a4d9e4f1b7a340c4c8632bcd7b"
     },
     {
       "path": "content/mods/lambdynamiclights.json",
@@ -414,7 +434,7 @@
     },
     {
       "path": "content/mods/redomesticate.json",
-      "sha1": "dc33ad7376e147f7ef40f5c66e551e363a97e185"
+      "sha1": "10bd38bb559e718add65b4aea0e8b70a2aab71ba"
     },
     {
       "path": "content/mods/reliable-emi.json",
@@ -466,7 +486,7 @@
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "dbcfa0faa8a7d384403e1b6cabd3df4aa7a66eb5"
+      "sha1": "fc04b121ed2984bd13547236bc8ab6c46d8eb0a1"
     },
     {
       "path": "content/mods/sooty-chimneys.json",
@@ -494,7 +514,7 @@
     },
     {
       "path": "content/mods/supplementaries.json",
-      "sha1": "86d7fa17b835591fb1c374b56ab4159edd48e1a7"
+      "sha1": "b3d944cabb68b55bb89ace04f28e919f13b7421b"
     },
     {
       "path": "content/mods/tectonic.json",
@@ -518,11 +538,11 @@
     },
     {
       "path": "content/mods/upgrade-aquatic.json",
-      "sha1": "522ae49bdf432633fb89a822e49ba21f52b89d78"
+      "sha1": "a47eb36c80c808f90cbcb6e5a1ff027c71cfde40"
     },
     {
       "path": "content/mods/vanillabackport.json",
-      "sha1": "d6f0bd5a770d614d4ec8493ff0bbeac885e97c31"
+      "sha1": "de942528fec919fd399172b453827e748af16508"
     },
     {
       "path": "content/mods/veil-bonk.json",

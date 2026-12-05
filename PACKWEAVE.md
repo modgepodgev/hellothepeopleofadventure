@@ -1,6 +1,6 @@
 # Hello The People Of Adventure
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 142 mods, 8 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 146 mods (1 dependency), 8 resource packs
 
 ## Contents
 
@@ -15,6 +15,7 @@
 - [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.2`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
 - [Architectury API](https://modrinth.com/project/architectury-api) `13.0.12+neoforge`
+- [AsyncParticles](https://modrinth.com/project/asyncparticles) `21.1.4.14`
 - [Azimuth API](https://modrinth.com/project/azimuth-api) `1.4.10`
 - [Better Clouds](https://modrinth.com/project/better-clouds) `1.13.11+1.21.1-neoforge-release`
 - [Better Days](https://modrinth.com/project/betterdays) `1.21.1-3.3.6.3-NEOFORGE`
@@ -59,6 +60,8 @@
 - [Customizable Player Models](https://modrinth.com/project/custom-player-models) `1.21v0.6.27a-neoforge`
 - [Deimos](https://modrinth.com/project/deimos) `1.21.1-neoforge-2.8`
 - [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.3.3-1.21.1`
+- [Dye Depot](https://modrinth.com/project/dye-depot) `2.1.3`
+- [Dye The World!](https://modrinth.com/project/dye-the-world) `2.5.0`
 - [EMF Compat: Core](https://modrinth.com/project/emf-compat-core) `2.4.0`
 - [EMF Compat: Create](https://modrinth.com/project/create-emf-compat-skyhook) `2.1.1`
 - [EMF Compat: Exposure](https://modrinth.com/project/emf-compat-exposure) `1.0.1`
@@ -80,6 +83,7 @@
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
 - [Fire Arrows Ignite Fire](https://modrinth.com/project/fire-arrows-ignite-fire) `neoforge-1.21.1-13.5`
 - [Fireflight](https://modrinth.com/project/fireflight) `1.1.0`
+- [Flerovium](https://modrinth.com/project/flerovium) `1.1.2`
 - [Gallery](https://modrinth.com/project/gallery) `2.0.1`
 - [Glaiden's Audio](https://modrinth.com/project/glaidens-audio) `1.5.4`
 - [Glaiden's audio Aeronautics compat](https://modrinth.com/project/glaidens-audio-aeronautics-compat) `1.0.0`

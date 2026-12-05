@@ -1,0 +1,25 @@
+{
+  "name": "Dye Depot",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "dl88rsIq",
+      "slug": "dye-depot",
+      "versionId": "CLaWmYU6",
+      "versionNumber": "2.1.3",
+      "filename": "dye-depot-1.21.1-neoforge-2.1.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/dl88rsIq/versions/CLaWmYU6/dye-depot-1.21.1-neoforge-2.1.3.jar",
+      "sha1": "30ba518ebe5bc7285ad269ca24d27b3f305bc357",
+      "sha512": "94e04613e5b46fd57cc977d2ed646a834d6f69b137ab5ea6ae301c1b55956f5c430d207ba11857fae32fda09e605eec477f32ad7b86759dbd64c6080f2b25c5f",
+      "fileSize": 1624537
+    }
+  },
+  "dependents": [
+    "naUMeOvG"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}
