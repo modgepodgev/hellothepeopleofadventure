@@ -1,6 +1,6 @@
 # Hello The People Of Adventure
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 146 mods (1 dependency), 8 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 147 mods (1 dependency), 8 resource packs
 
 ## Contents
 
@@ -141,6 +141,7 @@
 - [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.4`
 - [Supplementaries Touch-Ups](https://modrinth.com/project/supplementaries-touch-ups) `0.2`
 - [Tectonic](https://modrinth.com/project/tectonic) `3.0.28-neoforge-21.1`
+- [The Beyond](https://modrinth.com/project/the-beyond) `1.0.1`
 - [The Block Box](https://modrinth.com/project/the-block-box) `0.1.3`
 - [TooManyRecipeViewers](https://modrinth.com/project/tmrv) `0.9.0+mc.21.1`
 - [Tree Physics](https://modrinth.com/project/tree-physics) `neoforge-2.4`
